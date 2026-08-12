@@ -1,0 +1,687 @@
+{
+  "backend/database.py": {
+    "mtime": 1781876398.301612,
+    "ast_hash": "6873f2bcfade846013d6b55ba6a7afb0",
+    "semantic_hash": ""
+  },
+  "backend/main.py": {
+    "mtime": 1781876389.9075203,
+    "ast_hash": "ecf76a24f87fca2a44598b67872ca75d",
+    "semantic_hash": ""
+  },
+  "backend/models.py": {
+    "mtime": 1781764128.2169168,
+    "ast_hash": "4ba85b9c1f46318abc0d700b2ae5148f",
+    "semantic_hash": "4ba85b9c1f46318abc0d700b2ae5148f"
+  },
+  "backend/routers/__init__.py": {
+    "mtime": 1763805732.8035474,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "backend/routers/auth.py": {
+    "mtime": 1781761845.7515588,
+    "ast_hash": "c037b35a0cad3b1deaa276f1932f4b13",
+    "semantic_hash": "c037b35a0cad3b1deaa276f1932f4b13"
+  },
+  "backend/routers/gemini_proxy.py": {
+    "mtime": 1782076893.4640777,
+    "ast_hash": "54f6c6d45537d23ee54793a89778d6d8",
+    "semantic_hash": ""
+  },
+  "backend/routers/history.py": {
+    "mtime": 1781764149.2844112,
+    "ast_hash": "eff28863bf46921e5b8fee7e5e15380c",
+    "semantic_hash": "eff28863bf46921e5b8fee7e5e15380c"
+  },
+  "backend/services/gemini_service.py": {
+    "mtime": 1781799890.7668047,
+    "ast_hash": "1983bb96d365d5754153ea558b228087",
+    "semantic_hash": "1983bb96d365d5754153ea558b228087"
+  },
+  "backend/services/image_service.py": {
+    "mtime": 1781876394.2908702,
+    "ast_hash": "b8faa6d9d7ec86465fe54e5541c301df",
+    "semantic_hash": ""
+  },
+  "frontend/App.tsx": {
+    "mtime": 1781764168.5945177,
+    "ast_hash": "97227b2b8c7e78491585ad8603f87e76",
+    "semantic_hash": "97227b2b8c7e78491585ad8603f87e76"
+  },
+  "frontend/ConsultationForm.tsx": {
+    "mtime": 1782076880.3316817,
+    "ast_hash": "4606acc4c0cdca7b6234341f7cdb9e58",
+    "semantic_hash": ""
+  },
+  "frontend/cleanup.js": {
+    "mtime": 1765108468.1824157,
+    "ast_hash": "23851c702815fd8c40538089527abf27",
+    "semantic_hash": "23851c702815fd8c40538089527abf27"
+  },
+  "frontend/components/Accordion.tsx": {
+    "mtime": 1763805508.775467,
+    "ast_hash": "7e9dad99b86bdf8f1cbc81adf5106d30",
+    "semantic_hash": "7e9dad99b86bdf8f1cbc81adf5106d30"
+  },
+  "frontend/components/AiProcessingView.tsx": {
+    "mtime": 1763825814.8277006,
+    "ast_hash": "d5107899b09ca4d46547b76be767f6f6",
+    "semantic_hash": "d5107899b09ca4d46547b76be767f6f6"
+  },
+  "frontend/components/AiResponse.tsx": {
+    "mtime": 1763805508.7517908,
+    "ast_hash": "b09d0267b98c707699679ff0d8fe1790",
+    "semantic_hash": "b09d0267b98c707699679ff0d8fe1790"
+  },
+  "frontend/components/AnalyticsDashboard.tsx": {
+    "mtime": 1763805508.8413446,
+    "ast_hash": "0e2bdcdc4babda62f4df02169c0c8214",
+    "semantic_hash": "0e2bdcdc4babda62f4df02169c0c8214"
+  },
+  "frontend/components/AppNav.tsx": {
+    "mtime": 1763826493.7961104,
+    "ast_hash": "2e42f604581a94aaf98053e6112942b6",
+    "semantic_hash": "2e42f604581a94aaf98053e6112942b6"
+  },
+  "frontend/components/AuthModal.tsx": {
+    "mtime": 1781764084.381742,
+    "ast_hash": "9f9daeda089e32331e03e550b4c305bc",
+    "semantic_hash": "9f9daeda089e32331e03e550b4c305bc"
+  },
+  "frontend/components/Calendar.tsx": {
+    "mtime": 1763805508.8367994,
+    "ast_hash": "347c7f4e8f2334f6ef55cae687a0bd98",
+    "semantic_hash": "347c7f4e8f2334f6ef55cae687a0bd98"
+  },
+  "frontend/components/CameraCapture.tsx": {
+    "mtime": 1765125098.251679,
+    "ast_hash": "3a027b901b5b23b30c71ad11889bfcc0",
+    "semantic_hash": "3a027b901b5b23b30c71ad11889bfcc0"
+  },
+  "frontend/components/Chat.tsx": {
+    "mtime": 1763805508.819488,
+    "ast_hash": "c8ad9b99e389dbac8cbe41da5a61c058",
+    "semantic_hash": "c8ad9b99e389dbac8cbe41da5a61c058"
+  },
+  "frontend/components/ConsultationForm.tsx": {
+    "mtime": 1781873278.440697,
+    "ast_hash": "96e994aff651ff373a1541a2cad0f3e3",
+    "semantic_hash": "96e994aff651ff373a1541a2cad0f3e3"
+  },
+  "frontend/components/ConsultationHistory.tsx": {
+    "mtime": 1781874979.3981009,
+    "ast_hash": "1c5c07ac56554b562e65ad2203f4393a",
+    "semantic_hash": ""
+  },
+  "frontend/components/EducationalCenter.tsx": {
+    "mtime": 1763805508.822085,
+    "ast_hash": "ff58ebd309a5615f07b90db26e2c8f8e",
+    "semantic_hash": "ff58ebd309a5615f07b90db26e2c8f8e"
+  },
+  "frontend/components/EmptyState.tsx": {
+    "mtime": 1781763441.255878,
+    "ast_hash": "b145257df115110f2b2aabb1a53c3f88",
+    "semantic_hash": "b145257df115110f2b2aabb1a53c3f88"
+  },
+  "frontend/components/ErrorBoundary.tsx": {
+    "mtime": 1781723767.7290444,
+    "ast_hash": "5bea428ce95e96a9f086e00bfdecbf8c",
+    "semantic_hash": "5bea428ce95e96a9f086e00bfdecbf8c"
+  },
+  "frontend/components/FileUploader.tsx": {
+    "mtime": 1763813164.323692,
+    "ast_hash": "3fe1852547a63e9fa770e09b20751a42",
+    "semantic_hash": "3fe1852547a63e9fa770e09b20751a42"
+  },
+  "frontend/components/Footer.tsx": {
+    "mtime": 1774689976.185928,
+    "ast_hash": "800473df7ca412231d382b949173d2ed",
+    "semantic_hash": "800473df7ca412231d382b949173d2ed"
+  },
+  "frontend/components/GlassCard.tsx": {
+    "mtime": 1765125127.5509365,
+    "ast_hash": "ce4c58dd4006ad14a3cf8d6146fa4dc2",
+    "semantic_hash": "ce4c58dd4006ad14a3cf8d6146fa4dc2"
+  },
+  "frontend/components/Header.tsx": {
+    "mtime": 1781762049.5746162,
+    "ast_hash": "167834143cfe451b4fada7f13b625ff0",
+    "semantic_hash": "167834143cfe451b4fada7f13b625ff0"
+  },
+  "frontend/components/ImagePreviewModal.tsx": {
+    "mtime": 1763805508.790039,
+    "ast_hash": "649d975da40d4ba4a6ac635348839e81",
+    "semantic_hash": "649d975da40d4ba4a6ac635348839e81"
+  },
+  "frontend/components/InitialReportBubble.tsx": {
+    "mtime": 1763805508.8347657,
+    "ast_hash": "a55fed4691bb13a23199c91c59505754",
+    "semantic_hash": "a55fed4691bb13a23199c91c59505754"
+  },
+  "frontend/components/LiveDiagnosis.tsx": {
+    "mtime": 1763805508.8570893,
+    "ast_hash": "800516931c7226d802a9d880a882103b",
+    "semantic_hash": "800516931c7226d802a9d880a882103b"
+  },
+  "frontend/components/Modal.tsx": {
+    "mtime": 1763805508.8469305,
+    "ast_hash": "52661551862389f50d27ea5eb01cd3b6",
+    "semantic_hash": "52661551862389f50d27ea5eb01cd3b6"
+  },
+  "frontend/components/NetworkStatus.tsx": {
+    "mtime": 1781763946.926785,
+    "ast_hash": "50ad28a9f0e01145a246c355b4116534",
+    "semantic_hash": "50ad28a9f0e01145a246c355b4116534"
+  },
+  "frontend/components/NotificationsDropdown.tsx": {
+    "mtime": 1763805508.831175,
+    "ast_hash": "88507ffa7aac16b7b8067ddb29a9d042",
+    "semantic_hash": "88507ffa7aac16b7b8067ddb29a9d042"
+  },
+  "frontend/components/OnboardingWizard.tsx": {
+    "mtime": 1774689980.265746,
+    "ast_hash": "4f71382a6451205f5faa8076ba54da91",
+    "semantic_hash": "4f71382a6451205f5faa8076ba54da91"
+  },
+  "frontend/components/PaymentForm.tsx": {
+    "mtime": 1763805508.8530324,
+    "ast_hash": "b3b0f964a3ec07e4743052f8e115e011",
+    "semantic_hash": "b3b0f964a3ec07e4743052f8e115e011"
+  },
+  "frontend/components/PlantSelector.tsx": {
+    "mtime": 1781764182.797674,
+    "ast_hash": "9127c7f22cd052eadbbea085d629ff59",
+    "semantic_hash": "9127c7f22cd052eadbbea085d629ff59"
+  },
+  "frontend/components/Pricing.tsx": {
+    "mtime": 1763805508.755341,
+    "ast_hash": "06d28b117ce5af7bb4884596482fe635",
+    "semantic_hash": "06d28b117ce5af7bb4884596482fe635"
+  },
+  "frontend/components/Profile.tsx": {
+    "mtime": 1781761976.314008,
+    "ast_hash": "83daf8922478b1ba9f39b0de57b70cee",
+    "semantic_hash": "83daf8922478b1ba9f39b0de57b70cee"
+  },
+  "frontend/components/ReportModal.tsx": {
+    "mtime": 1763805508.844378,
+    "ast_hash": "94a20af11872a5d48eb88391fd4e25df",
+    "semantic_hash": "94a20af11872a5d48eb88391fd4e25df"
+  },
+  "frontend/components/SearchableSelect.tsx": {
+    "mtime": 1763839404.850425,
+    "ast_hash": "cbc22f1fcf6f136cd8b0e9f326e5707e",
+    "semantic_hash": "cbc22f1fcf6f136cd8b0e9f326e5707e"
+  },
+  "frontend/components/SkeletonLoader.tsx": {
+    "mtime": 1763805508.8500042,
+    "ast_hash": "deb265f843c60805696c6696bbf44113",
+    "semantic_hash": "deb265f843c60805696c6696bbf44113"
+  },
+  "frontend/components/ToastManager.tsx": {
+    "mtime": 1763805508.7930622,
+    "ast_hash": "ed1d8d3bad09db9ef64404763c8cfcf3",
+    "semantic_hash": "ed1d8d3bad09db9ef64404763c8cfcf3"
+  },
+  "frontend/components/charts/ConsultationTrendChart.tsx": {
+    "mtime": 1763805509.0839574,
+    "ast_hash": "d91c9e9d017c2f689ceacf124a8c6bbc",
+    "semantic_hash": "d91c9e9d017c2f689ceacf124a8c6bbc"
+  },
+  "frontend/components/charts/CropDistributionChart.tsx": {
+    "mtime": 1763805509.0809052,
+    "ast_hash": "8a74e910dbd2dff30b20517d8f2cca7a",
+    "semantic_hash": "8a74e910dbd2dff30b20517d8f2cca7a"
+  },
+  "frontend/components/icons/AgroAiIcon.tsx": {
+    "mtime": 1763805508.9664905,
+    "ast_hash": "abad2ceb95e9158eeab1ef2987af9e1f",
+    "semantic_hash": "abad2ceb95e9158eeab1ef2987af9e1f"
+  },
+  "frontend/components/icons/AlertTriangleIcon.tsx": {
+    "mtime": 1763805508.8695056,
+    "ast_hash": "70076a0b6ada58678210ddda954233af",
+    "semantic_hash": "70076a0b6ada58678210ddda954233af"
+  },
+  "frontend/components/icons/AwardIcon.tsx": {
+    "mtime": 1763805509.001305,
+    "ast_hash": "9e1559fdaebb0e22e10f0c8c50d89cd2",
+    "semantic_hash": "9e1559fdaebb0e22e10f0c8c50d89cd2"
+  },
+  "frontend/components/icons/BellIcon.tsx": {
+    "mtime": 1763805509.0063553,
+    "ast_hash": "c8c9ae07b977b50eca594e9e2ce1183a",
+    "semantic_hash": "c8c9ae07b977b50eca594e9e2ce1183a"
+  },
+  "frontend/components/icons/BookOpenIcon.tsx": {
+    "mtime": 1763805508.9055374,
+    "ast_hash": "906c4545cf02db4ec3ed59b5d17d1c0f",
+    "semantic_hash": "906c4545cf02db4ec3ed59b5d17d1c0f"
+  },
+  "frontend/components/icons/BrainCircuitIcon.tsx": {
+    "mtime": 1763805508.87254,
+    "ast_hash": "fefb356ad21266061ad35bfc8036cf5b",
+    "semantic_hash": "fefb356ad21266061ad35bfc8036cf5b"
+  },
+  "frontend/components/icons/CalendarDaysIcon.tsx": {
+    "mtime": 1763805508.9219975,
+    "ast_hash": "85b6ddda15eaa80abaabccdcfca36cc6",
+    "semantic_hash": "85b6ddda15eaa80abaabccdcfca36cc6"
+  },
+  "frontend/components/icons/CameraIcon.tsx": {
+    "mtime": 1763805508.9326446,
+    "ast_hash": "0c631c71c3bd18c9e828ead26dc0c817",
+    "semantic_hash": "0c631c71c3bd18c9e828ead26dc0c817"
+  },
+  "frontend/components/icons/CheckIcon.tsx": {
+    "mtime": 1763805508.9589088,
+    "ast_hash": "5fdd860eb2319759287e7ec7b1993fba",
+    "semantic_hash": "5fdd860eb2319759287e7ec7b1993fba"
+  },
+  "frontend/components/icons/ChevronDownIcon.tsx": {
+    "mtime": 1763805508.9361875,
+    "ast_hash": "99c54f99392c6290897b6d5d37a95789",
+    "semantic_hash": "99c54f99392c6290897b6d5d37a95789"
+  },
+  "frontend/components/icons/ClipboardListIcon.tsx": {
+    "mtime": 1763805508.8770978,
+    "ast_hash": "544befc501b1dbde9f1d6e920d1c2b49",
+    "semantic_hash": "544befc501b1dbde9f1d6e920d1c2b49"
+  },
+  "frontend/components/icons/ClockRewindIcon.tsx": {
+    "mtime": 1763805508.8801692,
+    "ast_hash": "fc41b00fb8b73d42cfc75fd54f98cae0",
+    "semantic_hash": "fc41b00fb8b73d42cfc75fd54f98cae0"
+  },
+  "frontend/components/icons/CloudyIcon.tsx": {
+    "mtime": 1763805508.9725506,
+    "ast_hash": "720ddb0319d6a8acc0af483ae7f634b7",
+    "semantic_hash": "720ddb0319d6a8acc0af483ae7f634b7"
+  },
+  "frontend/components/icons/CompassIcon.tsx": {
+    "mtime": 1763805509.042752,
+    "ast_hash": "8f14b4a1de1c1b6bd15783c9a92a0f5b",
+    "semantic_hash": "8f14b4a1de1c1b6bd15783c9a92a0f5b"
+  },
+  "frontend/components/icons/CopyIcon.tsx": {
+    "mtime": 1763805508.961942,
+    "ast_hash": "5b237330e30521ad697dfbf3de79a1a1",
+    "semantic_hash": "5b237330e30521ad697dfbf3de79a1a1"
+  },
+  "frontend/components/icons/CreditCardIcon.tsx": {
+    "mtime": 1763805509.0468178,
+    "ast_hash": "37b4f2f88c2adb8d029a762e248bcbb1",
+    "semantic_hash": "37b4f2f88c2adb8d029a762e248bcbb1"
+  },
+  "frontend/components/icons/CrosshairIcon.tsx": {
+    "mtime": 1763805508.9029846,
+    "ast_hash": "53c58e76cabbef10e3dfaeb7b7a2e01a",
+    "semantic_hash": "53c58e76cabbef10e3dfaeb7b7a2e01a"
+  },
+  "frontend/components/icons/FieldCropsIcon.tsx": {
+    "mtime": 1763805509.0505269,
+    "ast_hash": "8b3f1c5d852c02b11ecb2dce3e00dad9",
+    "semantic_hash": "8b3f1c5d852c02b11ecb2dce3e00dad9"
+  },
+  "frontend/components/icons/FileTextIcon.tsx": {
+    "mtime": 1763805508.9982738,
+    "ast_hash": "721039fff9168215bdc8b175ca8c1de1",
+    "semantic_hash": "721039fff9168215bdc8b175ca8c1de1"
+  },
+  "frontend/components/icons/FlagIcon.tsx": {
+    "mtime": 1763805509.0312533,
+    "ast_hash": "a294a30c2e727403b2058cf9917fabfa",
+    "semantic_hash": "a294a30c2e727403b2058cf9917fabfa"
+  },
+  "frontend/components/icons/FlaskConicalIcon.tsx": {
+    "mtime": 1763805508.8832042,
+    "ast_hash": "e2dff6f792c1f9bbcd7bf204a74482e1",
+    "semantic_hash": "e2dff6f792c1f9bbcd7bf204a74482e1"
+  },
+  "frontend/components/icons/FruitsIcon.tsx": {
+    "mtime": 1763805509.0586467,
+    "ast_hash": "3a58630f79f32eae9ee9bb11580a1e5f",
+    "semantic_hash": "3a58630f79f32eae9ee9bb11580a1e5f"
+  },
+  "frontend/components/icons/GardenFlowersIcon.tsx": {
+    "mtime": 1763805509.0672424,
+    "ast_hash": "aa0f83fe9fdfb2ed14109d95ebbcf4c1",
+    "semantic_hash": "aa0f83fe9fdfb2ed14109d95ebbcf4c1"
+  },
+  "frontend/components/icons/GitCompareArrowsIcon.tsx": {
+    "mtime": 1763805508.9680068,
+    "ast_hash": "2e9930494d275819eee67bb3bfd334ca",
+    "semantic_hash": "2e9930494d275819eee67bb3bfd334ca"
+  },
+  "frontend/components/icons/HelpCircleIcon.tsx": {
+    "mtime": 1763805509.0383582,
+    "ast_hash": "17b69bdb88ef8e2d8362c46ef896e81a",
+    "semantic_hash": "17b69bdb88ef8e2d8362c46ef896e81a"
+  },
+  "frontend/components/icons/HerbsIcon.tsx": {
+    "mtime": 1763805509.061668,
+    "ast_hash": "d3b9ab003aadad3d4ef59dd0cf5241bc",
+    "semantic_hash": "d3b9ab003aadad3d4ef59dd0cf5241bc"
+  },
+  "frontend/components/icons/HistoryIcon.tsx": {
+    "mtime": 1763805508.8862484,
+    "ast_hash": "cf63f22f3bd2801f63ae52b75e099054",
+    "semantic_hash": "cf63f22f3bd2801f63ae52b75e099054"
+  },
+  "frontend/components/icons/IndoorPlantsIcon.tsx": {
+    "mtime": 1763805509.0652099,
+    "ast_hash": "567629cb997a61e5fcec9a832f5d45b2",
+    "semantic_hash": "567629cb997a61e5fcec9a832f5d45b2"
+  },
+  "frontend/components/icons/InfoIcon.tsx": {
+    "mtime": 1763805508.9447713,
+    "ast_hash": "0c5d10195b06bd71a2e1d3cbd865e208",
+    "semantic_hash": "0c5d10195b06bd71a2e1d3cbd865e208"
+  },
+  "frontend/components/icons/LayersIcon.tsx": {
+    "mtime": 1763805508.8893352,
+    "ast_hash": "b26f0d7515bab923534e927d94454e15",
+    "semantic_hash": "b26f0d7515bab923534e927d94454e15"
+  },
+  "frontend/components/icons/LeafIcon.tsx": {
+    "mtime": 1763805508.866678,
+    "ast_hash": "a954b911a3cc9864dcca4b63817207fa",
+    "semantic_hash": "a954b911a3cc9864dcca4b63817207fa"
+  },
+  "frontend/components/icons/ListIcon.tsx": {
+    "mtime": 1763805508.9911952,
+    "ast_hash": "e5c7897c134a84dc2690c741c382f8bb",
+    "semantic_hash": "e5c7897c134a84dc2690c741c382f8bb"
+  },
+  "frontend/components/icons/MapIcon.tsx": {
+    "mtime": 1763805508.9952447,
+    "ast_hash": "77f01f25162c9783db6427bc70229c00",
+    "semantic_hash": "77f01f25162c9783db6427bc70229c00"
+  },
+  "frontend/components/icons/MapPinIcon.tsx": {
+    "mtime": 1763805508.8908527,
+    "ast_hash": "17fd85ea782a1ddd7b50bfb66171ad03",
+    "semantic_hash": "17fd85ea782a1ddd7b50bfb66171ad03"
+  },
+  "frontend/components/icons/MessageSquareIcon.tsx": {
+    "mtime": 1763805509.008874,
+    "ast_hash": "fb9878caae02994837780b0927d14ea5",
+    "semantic_hash": "fb9878caae02994837780b0927d14ea5"
+  },
+  "frontend/components/icons/MicrophoneIcon.tsx": {
+    "mtime": 1763805509.0286098,
+    "ast_hash": "f6e4bc18ec9f2aa1edca3bf91764829c",
+    "semantic_hash": "f6e4bc18ec9f2aa1edca3bf91764829c"
+  },
+  "frontend/components/icons/MoonIcon.tsx": {
+    "mtime": 1763805508.9280887,
+    "ast_hash": "130c56ca9921a903b5ff6dc13d7ecdf1",
+    "semantic_hash": "130c56ca9921a903b5ff6dc13d7ecdf1"
+  },
+  "frontend/components/icons/MortarBoardIcon.tsx": {
+    "mtime": 1763805509.0119061,
+    "ast_hash": "d90759951a2cd54492903d340bab3904",
+    "semantic_hash": "d90759951a2cd54492903d340bab3904"
+  },
+  "frontend/components/icons/PackageIcon.tsx": {
+    "mtime": 1763805508.9189668,
+    "ast_hash": "392ada9bcb2bfef4a891c4576c31320d",
+    "semantic_hash": "392ada9bcb2bfef4a891c4576c31320d"
+  },
+  "frontend/components/icons/PaperclipIcon.tsx": {
+    "mtime": 1763805509.014935,
+    "ast_hash": "88a45d4409eb2e82fafba8fb48a35c23",
+    "semantic_hash": "88a45d4409eb2e82fafba8fb48a35c23"
+  },
+  "frontend/components/icons/PencilIcon.tsx": {
+    "mtime": 1763805508.956319,
+    "ast_hash": "d5d85fd704304c8792021adccb821c52",
+    "semantic_hash": "d5d85fd704304c8792021adccb821c52"
+  },
+  "frontend/components/icons/RainyIcon.tsx": {
+    "mtime": 1763805508.9771004,
+    "ast_hash": "be8f7ef22700890b58cb2d80b9e4b1b7",
+    "semantic_hash": "be8f7ef22700890b58cb2d80b9e4b1b7"
+  },
+  "frontend/components/icons/SearchIcon.tsx": {
+    "mtime": 1763805508.9376993,
+    "ast_hash": "1d4d22a5c8153124a9e7473dbadcab4c",
+    "semantic_hash": "1d4d22a5c8153124a9e7473dbadcab4c"
+  },
+  "frontend/components/icons/SendIcon.tsx": {
+    "mtime": 1763805509.017969,
+    "ast_hash": "7690a952f66f5b6ea818c964da621bd7",
+    "semantic_hash": "7690a952f66f5b6ea818c964da621bd7"
+  },
+  "frontend/components/icons/ShieldCheckIcon.tsx": {
+    "mtime": 1763805508.9475138,
+    "ast_hash": "19fc8cd6a47c502cf238baa661ba5abe",
+    "semantic_hash": "19fc8cd6a47c502cf238baa661ba5abe"
+  },
+  "frontend/components/icons/SnowyIcon.tsx": {
+    "mtime": 1763805508.9814415,
+    "ast_hash": "ebc4c2bf383b9ea7186ee75e0fd369f4",
+    "semantic_hash": "ebc4c2bf383b9ea7186ee75e0fd369f4"
+  },
+  "frontend/components/icons/SparklesIcon.tsx": {
+    "mtime": 1763805508.893881,
+    "ast_hash": "1a8339fed3fec05e54ec1146a2533640",
+    "semantic_hash": "1a8339fed3fec05e54ec1146a2533640"
+  },
+  "frontend/components/icons/SproutIcon.tsx": {
+    "mtime": 1763805508.9885194,
+    "ast_hash": "70511d9443f3b87b9ab09312c4e484f3",
+    "semantic_hash": "70511d9443f3b87b9ab09312c4e484f3"
+  },
+  "frontend/components/icons/StarIcon.tsx": {
+    "mtime": 1763805508.9162211,
+    "ast_hash": "620364e214c3a85945b0b4f77fbac5d5",
+    "semantic_hash": "620364e214c3a85945b0b4f77fbac5d5"
+  },
+  "frontend/components/icons/SunIcon.tsx": {
+    "mtime": 1763805508.9250216,
+    "ast_hash": "54ee6fbd1215d2a9b775c679ac3a4136",
+    "semantic_hash": "54ee6fbd1215d2a9b775c679ac3a4136"
+  },
+  "frontend/components/icons/TargetIcon.tsx": {
+    "mtime": 1763805508.8969107,
+    "ast_hash": "777ed779d2f171b3192dd1e7df54fc18",
+    "semantic_hash": "777ed779d2f171b3192dd1e7df54fc18"
+  },
+  "frontend/components/icons/TeseIcon.tsx": {
+    "mtime": 1774708519.387848,
+    "ast_hash": "7faf5e0f51ec244477be8e16ac70f4b1",
+    "semantic_hash": "7faf5e0f51ec244477be8e16ac70f4b1"
+  },
+  "frontend/components/icons/ThermometerIcon.tsx": {
+    "mtime": 1763805508.899937,
+    "ast_hash": "f2b5b20877c826843b2e8dfb82316eb8",
+    "semantic_hash": "f2b5b20877c826843b2e8dfb82316eb8"
+  },
+  "frontend/components/icons/ThunderstormIcon.tsx": {
+    "mtime": 1763805508.9854887,
+    "ast_hash": "fe0b22c973be80272cbbe19e1e42799c",
+    "semantic_hash": "fe0b22c973be80272cbbe19e1e42799c"
+  },
+  "frontend/components/icons/TrashIcon.tsx": {
+    "mtime": 1763805508.9085672,
+    "ast_hash": "3a6f5fafd5e1562a5b0b734cbebef37b",
+    "semantic_hash": "3a6f5fafd5e1562a5b0b734cbebef37b"
+  },
+  "frontend/components/icons/TrendingUpIcon.tsx": {
+    "mtime": 1763805509.0347967,
+    "ast_hash": "1fe0d178f486a31a55cd0c1235934ae8",
+    "semantic_hash": "1fe0d178f486a31a55cd0c1235934ae8"
+  },
+  "frontend/components/icons/UploadCloudIcon.tsx": {
+    "mtime": 1763805508.9417503,
+    "ast_hash": "d39ae07934f15281694433b5813eaa46",
+    "semantic_hash": "d39ae07934f15281694433b5813eaa46"
+  },
+  "frontend/components/icons/UserIcon.tsx": {
+    "mtime": 1763805509.0225294,
+    "ast_hash": "6b6164edcbd9d4afa630e2508a823971",
+    "semantic_hash": "6b6164edcbd9d4afa630e2508a823971"
+  },
+  "frontend/components/icons/VegetablesIcon.tsx": {
+    "mtime": 1763805509.0550933,
+    "ast_hash": "37826e55ac66dfc949719bad8f0ea6e7",
+    "semantic_hash": "37826e55ac66dfc949719bad8f0ea6e7"
+  },
+  "frontend/components/icons/ViewfinderIcon.tsx": {
+    "mtime": 1763805509.0701451,
+    "ast_hash": "5a159eafe9e2d102f42bcd2de105cb21",
+    "semantic_hash": "5a159eafe9e2d102f42bcd2de105cb21"
+  },
+  "frontend/components/icons/WandSparklesIcon.tsx": {
+    "mtime": 1763805508.9126866,
+    "ast_hash": "7a2472cb9119bf799efbed1e85cd3524",
+    "semantic_hash": "7a2472cb9119bf799efbed1e85cd3524"
+  },
+  "frontend/components/icons/XIcon.tsx": {
+    "mtime": 1763805508.9522913,
+    "ast_hash": "37e2f04530cd8c252b822d9e359f47e8",
+    "semantic_hash": "37e2f04530cd8c252b822d9e359f47e8"
+  },
+  "frontend/components/icons/ZapIcon.tsx": {
+    "mtime": 1763805508.9502704,
+    "ast_hash": "73939ecc3c153904aff5dd8bec06ab14",
+    "semantic_hash": "73939ecc3c153904aff5dd8bec06ab14"
+  },
+  "frontend/components/ui/GlassCard.tsx": {
+    "mtime": 1774689735.277344,
+    "ast_hash": "0419b03bd30e1552bd90a4114882e1a3",
+    "semantic_hash": "0419b03bd30e1552bd90a4114882e1a3"
+  },
+  "frontend/components/ui/TeseLogo.tsx": {
+    "mtime": 1774708492.4751048,
+    "ast_hash": "b81524d19a2fd467468af83ef27b334d",
+    "semantic_hash": "b81524d19a2fd467468af83ef27b334d"
+  },
+  "frontend/constants.ts": {
+    "mtime": 1781762775.7352922,
+    "ast_hash": "d9620bf5fb43a3c0bc9975d25a8800f7",
+    "semantic_hash": "d9620bf5fb43a3c0bc9975d25a8800f7"
+  },
+  "frontend/constants/agronomyData.ts": {
+    "mtime": 1765127208.0252798,
+    "ast_hash": "fb4522c95454829ba5b4897e14ef0e74",
+    "semantic_hash": "fb4522c95454829ba5b4897e14ef0e74"
+  },
+  "frontend/context/AuthContext.tsx": {
+    "mtime": 1781763379.307486,
+    "ast_hash": "18a7587fd5ffbdde9ead9ac9e408365c",
+    "semantic_hash": "18a7587fd5ffbdde9ead9ac9e408365c"
+  },
+  "frontend/context/ConsultationContext.tsx": {
+    "mtime": 1781763403.8191147,
+    "ast_hash": "85799e4c71db7d09404dc33f20dbffc0",
+    "semantic_hash": "85799e4c71db7d09404dc33f20dbffc0"
+  },
+  "frontend/index.tsx": {
+    "mtime": 1781763422.0388896,
+    "ast_hash": "746ae6f3805e3459c889426630ce4068",
+    "semantic_hash": "746ae6f3805e3459c889426630ce4068"
+  },
+  "frontend/services/authService.ts": {
+    "mtime": 1781874975.20838,
+    "ast_hash": "3978951c7745e7e2a8afc61556822e7b",
+    "semantic_hash": ""
+  },
+  "frontend/services/db.ts": {
+    "mtime": 1781764057.7191002,
+    "ast_hash": "cc86f714978469ed78f0a19581390be9",
+    "semantic_hash": "cc86f714978469ed78f0a19581390be9"
+  },
+  "frontend/services/geminiService.ts": {
+    "mtime": 1781874970.2466853,
+    "ast_hash": "ff053b102d6daf20d6da54b7f3d89594",
+    "semantic_hash": ""
+  },
+  "frontend/services/historyService.ts": {
+    "mtime": 1781874966.466633,
+    "ast_hash": "c4810d137c0ab0038e9ad0ac22d5f704",
+    "semantic_hash": ""
+  },
+  "frontend/services/weatherService.ts": {
+    "mtime": 1763805508.735898,
+    "ast_hash": "307496003dda82c8a17690c487c4915e",
+    "semantic_hash": "307496003dda82c8a17690c487c4915e"
+  },
+  "frontend/sw.js": {
+    "mtime": 1781761999.7257898,
+    "ast_hash": "81ac1251e5c30b81ac32a684711aa3d0",
+    "semantic_hash": "81ac1251e5c30b81ac32a684711aa3d0"
+  },
+  "frontend/types.ts": {
+    "mtime": 1781873465.156924,
+    "ast_hash": "b2791140a52920c1051c4329c777f254",
+    "semantic_hash": "b2791140a52920c1051c4329c777f254"
+  },
+  "frontend/vite-env.d.ts": {
+    "mtime": 1765108232.422201,
+    "ast_hash": "d8e56bfb1e2b2b61ef4b8ef4fd72d35b",
+    "semantic_hash": "d8e56bfb1e2b2b61ef4b8ef4fd72d35b"
+  },
+  "frontend/vite.config.ts": {
+    "mtime": 1781763922.512705,
+    "ast_hash": "aadc22606a9c2624928337a4411d7209",
+    "semantic_hash": "aadc22606a9c2624928337a4411d7209"
+  },
+  "frontend/components/map/GeorgiaMap.tsx": {
+    "mtime": 1763805508.8148966,
+    "ast_hash": "a1688a211353e4dbb2fc3ae0b69fb1c5",
+    "semantic_hash": "a1688a211353e4dbb2fc3ae0b69fb1c5"
+  },
+  "frontend/components/map/RealMap.tsx": {
+    "mtime": 1763828133.0964072,
+    "ast_hash": "e62fc8d37d1d2dd3289bfeed8e4b2774",
+    "semantic_hash": "e62fc8d37d1d2dd3289bfeed8e4b2774"
+  },
+  "frontend/components/weather/WeatherAlert.tsx": {
+    "mtime": 1781873348.183002,
+    "ast_hash": "c1ef0e9520eeb196e1eb1ddbdc814260",
+    "semantic_hash": "c1ef0e9520eeb196e1eb1ddbdc814260"
+  },
+  "frontend/components/weather/WeatherDisplay.tsx": {
+    "mtime": 1781873360.4762251,
+    "ast_hash": "4ae2b3e1a5666de058e4d533a2d19fcf",
+    "semantic_hash": "4ae2b3e1a5666de058e4d533a2d19fcf"
+  },
+  "frontend/components/weather/WeatherIcon.tsx": {
+    "mtime": 1781873370.2717533,
+    "ast_hash": "4f34fecc59d692ad99892e4cdbe0a39e",
+    "semantic_hash": "4f34fecc59d692ad99892e4cdbe0a39e"
+  },
+  "frontend/components/form/PhotoAnalysisComponent.tsx": {
+    "mtime": 1782076853.7707963,
+    "ast_hash": "2dd797b8d178867b2b092d4c0a222832",
+    "semantic_hash": ""
+  },
+  "frontend/components/form/StepDetails.tsx": {
+    "mtime": 1782076868.7214577,
+    "ast_hash": "c4aa5bc5a8732fec89f8d82a9a98decf",
+    "semantic_hash": ""
+  },
+  "frontend/components/form/StepPhotoUpload.tsx": {
+    "mtime": 1782076864.372639,
+    "ast_hash": "c655c8e758fee849c19eee333c4fdf08",
+    "semantic_hash": ""
+  },
+  "frontend/components/form/StepPlantLocation.tsx": {
+    "mtime": 1782076860.064745,
+    "ast_hash": "901ade4246b520626ed141f4eb904765",
+    "semantic_hash": ""
+  },
+  "frontend/components/form/StepReview.tsx": {
+    "mtime": 1782076872.8272376,
+    "ast_hash": "a7e67d7e70327227d31239f2f945b387",
+    "semantic_hash": ""
+  },
+  "frontend/components/form/WizardProgress.tsx": {
+    "mtime": 1782076849.5703938,
+    "ast_hash": "39dfb498d99446754d25092fc26ccd82",
+    "semantic_hash": ""
+  }
+}

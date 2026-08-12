@@ -1,0 +1,725 @@
+{
+  "communities": {
+    "0": [
+      "components_consultationform",
+      "components_consultationform_consultationform",
+      "components_consultationform_consultationformprops",
+      "components_consultationform_locationtab",
+      "components_consultationform_steps",
+      "components_consultationform_wizardprogress",
+      "frontend_constants_affected_area_options",
+      "frontend_constants_location_coordinates",
+      "frontend_constants_locations",
+      "frontend_constants_soil_types",
+      "frontend_constants_symptom_onset_options",
+      "frontend_consultationform",
+      "frontend_consultationform_consultationform",
+      "frontend_consultationform_consultationformprops",
+      "frontend_consultationform_steps",
+      "frontend_consultationform_wizardprogress",
+      "frontend_types_currentweather",
+      "frontend_types_dailyforecast",
+      "frontend_types_photoanalysisresult",
+      "frontend_types_weatherdata",
+      "map_realmap",
+      "map_realmap_defaulticon",
+      "map_realmap_realmap",
+      "services_geminiservice",
+      "services_geminiservice_continuechat",
+      "services_geminiservice_getagronomyadvice",
+      "services_geminiservice_getauthheaders",
+      "services_geminiservice_getliveanalysis",
+      "services_geminiservice_getpersonalizedcalendar",
+      "services_geminiservice_getphotoanalysis",
+      "services_geminiservice_getproactivealerts",
+      "services_geminiservice_getregionfromcoordinates",
+      "services_weatherservice",
+      "services_weatherservice_fetchweather",
+      "services_weatherservice_getweatherbycoords",
+      "services_weatherservice_getweatherbylocation",
+      "services_weatherservice_mapwmocodetocondition",
+      "services_weatherservice_wmo_code_map",
+      "weather_weatheralert",
+      "weather_weatheralert_weatheralert",
+      "weather_weatheralert_weatheralertprops",
+      "weather_weatherdisplay",
+      "weather_weatherdisplay_weatherdisplay",
+      "weather_weatherdisplay_weatherdisplayprops",
+      "weather_weathericon",
+      "weather_weathericon_weathericon",
+      "weather_weathericon_weathericonprops"
+    ],
+    "1": [
+      "components_accordion",
+      "components_accordion_accordion",
+      "components_accordion_accordioncontext",
+      "components_accordion_accordioncontexttype",
+      "components_accordion_accordionitem",
+      "components_accordion_accordionitemprops",
+      "components_accordion_accordionprops",
+      "components_reportmodal",
+      "components_reportmodal_calendarweekicon",
+      "components_reportmodal_reportmodal",
+      "components_reportmodal_reportmodalprops",
+      "components_reportmodal_severityscoregauge",
+      "components_reportmodal_sunicon",
+      "components_reportmodal_userinputsummarycard",
+      "components_searchableselect",
+      "components_searchableselect_searchableselect",
+      "components_searchableselect_searchableselectprops",
+      "frontend_types_userinputsummary",
+      "icons_braincircuiticon",
+      "icons_braincircuiticon_braincircuiticon",
+      "icons_chevrondownicon",
+      "icons_chevrondownicon_chevrondownicon",
+      "icons_clockrewindicon",
+      "icons_clockrewindicon_clockrewindicon",
+      "icons_copyicon",
+      "icons_copyicon_copyicon",
+      "icons_filetexticon",
+      "icons_filetexticon_filetexticon",
+      "icons_gitcomparearrowsicon",
+      "icons_gitcomparearrowsicon_gitcomparearrowsicon",
+      "icons_mappinicon",
+      "icons_mappinicon_mappinicon",
+      "icons_pencilicon",
+      "icons_pencilicon_pencilicon",
+      "icons_searchicon",
+      "icons_searchicon_searchicon",
+      "icons_sparklesicon",
+      "icons_sparklesicon_sparklesicon",
+      "icons_targeticon",
+      "icons_targeticon_targeticon",
+      "icons_thermometericon",
+      "icons_thermometericon_thermometericon"
+    ],
+    "2": [
+      "any",
+      "backend_main",
+      "backend_main_global_exception_handler",
+      "backend_main_read_root",
+      "backend_routers_auth_py_session",
+      "backend_routers_auth_py_user",
+      "backend_routers_history_py_session",
+      "backend_routers_history_py_user",
+      "basemodel",
+      "exception",
+      "oauth2passwordrequestform",
+      "request",
+      "routers_auth",
+      "routers_auth_config",
+      "routers_auth_create_access_token",
+      "routers_auth_get_current_user",
+      "routers_auth_get_password_hash",
+      "routers_auth_login",
+      "routers_auth_read_users_me",
+      "routers_auth_signup",
+      "routers_auth_token",
+      "routers_auth_usercreate",
+      "routers_auth_userresponse",
+      "routers_auth_verify_password",
+      "routers_gemini_proxy",
+      "routers_gemini_proxy_check_rate_limit",
+      "routers_gemini_proxy_consultationrequest",
+      "routers_gemini_proxy_get_agronomy_advice",
+      "routers_history",
+      "routers_history_config",
+      "routers_history_consultationschema",
+      "routers_history_delete_consultation",
+      "routers_history_feedbackschema",
+      "routers_history_get_history",
+      "routers_history_submit_feedback",
+      "services_gemini_service",
+      "services_gemini_service_generate_advice",
+      "services_gemini_service_get_gemini_model",
+      "session",
+      "timedelta",
+      "user"
+    ],
+    "3": [
+      "components_imagepreviewmodal",
+      "components_imagepreviewmodal_imagepreviewmodal",
+      "components_imagepreviewmodal_imagepreviewmodalprops",
+      "components_livediagnosis",
+      "components_livediagnosis_livediagnosis",
+      "components_livediagnosis_livediagnosisprops",
+      "components_livediagnosis_status",
+      "components_modal",
+      "components_modal_modal",
+      "components_modal_modalprops",
+      "components_onboardingwizard",
+      "components_onboardingwizard_onboardingwizard",
+      "components_onboardingwizard_onboardingwizardprops",
+      "components_onboardingwizard_steps",
+      "components_toastmanager",
+      "components_toastmanager_checkcircleicon",
+      "components_toastmanager_infocircleicon",
+      "components_toastmanager_toast",
+      "components_toastmanager_toastconfig",
+      "components_toastmanager_toastcontext",
+      "components_toastmanager_toastcontexttype",
+      "components_toastmanager_usetoast",
+      "components_toastmanager_xcircleicon",
+      "frontend_types_liveanalysisresult",
+      "frontend_types_toastmessage",
+      "frontend_types_toasttype",
+      "icons_alerttriangleicon",
+      "icons_alerttriangleicon_alerttriangleicon",
+      "icons_clipboardlisticon",
+      "icons_clipboardlisticon_clipboardlisticon",
+      "icons_infoicon",
+      "icons_infoicon_infoicon",
+      "icons_shieldcheckicon",
+      "icons_shieldcheckicon_shieldcheckicon",
+      "icons_viewfindericon",
+      "icons_viewfindericon_viewfindericon",
+      "icons_wandsparklesicon",
+      "icons_wandsparklesicon_wandsparklesicon",
+      "icons_xicon",
+      "icons_xicon_xicon"
+    ],
+    "4": [
+      "components_airesponse",
+      "components_airesponse_airesponse",
+      "components_airesponse_airesponseprops",
+      "components_airesponse_feedbackrating",
+      "components_cameracapture",
+      "components_cameracapture_cameracapture",
+      "components_cameracapture_cameracaptureprops",
+      "components_chat",
+      "components_chat_chat",
+      "components_chat_chatprops",
+      "components_chat_usespeechrecognition",
+      "components_footer",
+      "components_footer_footer",
+      "components_initialreportbubble",
+      "components_initialreportbubble_initialreportbubble",
+      "components_initialreportbubble_initialreportbubbleprops",
+      "frontend_constants_feedback_tags",
+      "frontend_types",
+      "frontend_types_aiadvice",
+      "frontend_types_chatmessage",
+      "frontend_types_feedback",
+      "frontend_types_imagefile",
+      "frontend_types_liveanalysisfinding",
+      "frontend_types_toastcontexttype",
+      "icons_cameraicon",
+      "icons_cameraicon_cameraicon",
+      "icons_flagicon",
+      "icons_flagicon_flagicon",
+      "icons_microphoneicon",
+      "icons_microphoneicon_microphoneicon",
+      "icons_paperclipicon",
+      "icons_paperclipicon_paperclipicon",
+      "icons_sendicon",
+      "icons_sendicon_sendicon",
+      "icons_staricon",
+      "icons_staricon_staricon",
+      "icons_staricon_stariconprops",
+      "icons_teseicon",
+      "icons_teseicon_teseicon"
+    ],
+    "5": [
+      "charts_consultationtrendchart",
+      "charts_consultationtrendchart_consultationtrendchart",
+      "charts_consultationtrendchart_consultationtrendchartprops",
+      "charts_cropdistributionchart",
+      "charts_cropdistributionchart_colors",
+      "charts_cropdistributionchart_cropdistributionchart",
+      "charts_cropdistributionchart_cropdistributionchartprops",
+      "components_analyticsdashboard",
+      "components_analyticsdashboard_analyticsdashboard",
+      "components_analyticsdashboard_analyticsdashboardprops",
+      "components_analyticsdashboard_chartskeleton",
+      "components_consultationhistory",
+      "components_consultationhistory_consultationhistory",
+      "components_consultationhistory_consultationhistoryprops",
+      "components_consultationhistory_consultationhistoryskeleton",
+      "components_consultationhistory_getseverityclasses",
+      "components_profile",
+      "components_profile_profile",
+      "components_profile_profileprops",
+      "context_consultationcontext",
+      "context_consultationcontext_consultationcontext",
+      "context_consultationcontext_consultationcontexttype",
+      "context_consultationcontext_consultationprovider",
+      "context_consultationcontext_useconsultations",
+      "frontend_constants_storage_keys",
+      "frontend_types_chartdatapoint",
+      "frontend_types_consultation",
+      "frontend_types_formstatedata",
+      "frontend_types_userprofile",
+      "icons_layersicon",
+      "icons_layersicon_layersicon",
+      "icons_trendingupicon",
+      "icons_trendingupicon_trendingupicon",
+      "icons_usericon",
+      "icons_usericon_usericon"
+    ],
+    "6": [
+      "components_aiprocessingview",
+      "components_aiprocessingview_aiprocessingview",
+      "components_aiprocessingview_analysissteps",
+      "components_appnav",
+      "components_appnav_appnav",
+      "components_appnav_appnavprops",
+      "components_appnav_apptab",
+      "components_paymentform",
+      "components_paymentform_paymentform",
+      "components_paymentform_paymentformprops",
+      "frontend_app",
+      "frontend_app_app",
+      "frontend_app_apptab",
+      "frontend_app_calendar",
+      "frontend_app_educationalcenter",
+      "frontend_app_initialformstate",
+      "frontend_app_initialprofile",
+      "frontend_app_livediagnosis",
+      "frontend_app_profile",
+      "frontend_app_status",
+      "frontend_app_subscriptionplan",
+      "frontend_app_theme",
+      "frontend_types_chatmessagepart",
+      "icons_creditcardicon",
+      "icons_creditcardicon_creditcardicon",
+      "services_db",
+      "services_db_getdb",
+      "services_db_getdbitem",
+      "services_db_removedbitem",
+      "services_db_setdbitem",
+      "services_historyservice",
+      "services_historyservice_deleteconsultation",
+      "services_historyservice_getauthheaders",
+      "services_historyservice_gethistory",
+      "services_historyservice_submitfeedback"
+    ],
+    "7": [
+      "components_authmodal",
+      "components_authmodal_authmodal",
+      "components_authmodal_authmodalprops",
+      "components_errorboundary",
+      "components_errorboundary_errorboundary",
+      "components_errorboundary_errorboundary_componentdidcatch",
+      "components_errorboundary_errorboundary_getderivedstatefromerror",
+      "components_errorboundary_errorboundary_handlereset",
+      "components_errorboundary_errorboundary_render",
+      "components_errorboundary_props",
+      "components_errorboundary_state",
+      "components_glasscard",
+      "components_glasscard_glasscard",
+      "components_glasscard_glasscardprops",
+      "components_toastmanager_toastprovider",
+      "context_authcontext",
+      "context_authcontext_authcontext",
+      "context_authcontext_authcontexttype",
+      "context_authcontext_authprovider",
+      "context_authcontext_useauth",
+      "frontend_index",
+      "frontend_index_root",
+      "frontend_index_rootelement",
+      "services_authservice",
+      "services_authservice_getme",
+      "services_authservice_login",
+      "services_authservice_loginresponse",
+      "services_authservice_logout",
+      "services_authservice_signup",
+      "services_authservice_userresponse"
+    ],
+    "8": [
+      "components_educationalcenter",
+      "components_educationalcenter_articlemodal",
+      "components_educationalcenter_educationalcenter",
+      "components_plantselector",
+      "components_plantselector_plantselector",
+      "components_plantselector_plantselectorprops",
+      "frontend_constants",
+      "frontend_constants_all_plants",
+      "frontend_constants_articles_data",
+      "frontend_constants_badge_definitions",
+      "frontend_constants_calendar_task_templates",
+      "frontend_constants_plant_categories",
+      "frontend_constants_plant_category_icons",
+      "frontend_constants_problems",
+      "frontend_constants_weather_conditions",
+      "frontend_constants_xp_amounts",
+      "frontend_types_article",
+      "frontend_types_badge",
+      "icons_mortarboardicon",
+      "icons_mortarboardicon_mortarboardicon"
+    ],
+    "9": [
+      "components_calendar",
+      "components_calendar_calendar",
+      "components_calendar_calendarprops",
+      "components_calendar_calendarskeleton",
+      "components_calendar_tasktypeicon",
+      "components_pricing",
+      "components_pricing_plans",
+      "components_pricing_pricing",
+      "components_pricing_pricingprops",
+      "components_skeletonloader",
+      "components_skeletonloader_skeletonloader",
+      "components_skeletonloader_skeletonloaderprops",
+      "frontend_types_calendartask",
+      "icons_calendardaysicon",
+      "icons_calendardaysicon_calendardaysicon",
+      "icons_checkicon",
+      "icons_checkicon_checkicon",
+      "icons_zapicon",
+      "icons_zapicon_zapicon"
+    ],
+    "10": [
+      "components_header",
+      "components_header_header",
+      "components_header_headerprops",
+      "components_notificationsdropdown",
+      "components_notificationsdropdown_notificationsdropdown",
+      "components_notificationsdropdown_notificationsdropdownprops",
+      "frontend_types_alertnotification",
+      "icons_bellicon",
+      "icons_bellicon_bellicon",
+      "icons_trashicon",
+      "icons_trashicon_trashicon",
+      "ui_glasscard",
+      "ui_glasscard_glasscard",
+      "ui_glasscard_glasscardprops",
+      "ui_teselogo",
+      "ui_teselogo_teselogo",
+      "ui_teselogo_teselogoprops"
+    ],
+    "11": [
+      "constants_agronomydata",
+      "constants_agronomydata_cropdata",
+      "constants_agronomydata_diseasedata",
+      "constants_agronomydata_formatcropcontext",
+      "constants_agronomydata_formatdiseasecontext",
+      "constants_agronomydata_georgian_crops",
+      "constants_agronomydata_georgian_diseases",
+      "constants_agronomydata_getcropdata",
+      "constants_agronomydata_getcropsforregion",
+      "constants_agronomydata_getdiseasedata",
+      "constants_agronomydata_getdiseasesforcrop",
+      "constants_agronomydata_searchdiseasesbysymptom"
+    ],
+    "12": [
+      "backend_database",
+      "backend_database_get_db",
+      "backend_models",
+      "backend_models_consultation",
+      "backend_models_user",
+      "base"
+    ],
+    "13": [
+      "components_fileuploader",
+      "components_fileuploader_fileuploader",
+      "components_fileuploader_fileuploaderprops",
+      "icons_uploadcloudicon",
+      "icons_uploadcloudicon_uploadcloudicon"
+    ],
+    "14": [
+      "map_georgiamap",
+      "map_georgiamap_georgiamap",
+      "map_georgiamap_georgiamapprops",
+      "map_georgiamap_mapdata"
+    ],
+    "15": [
+      "components_emptystate",
+      "components_emptystate_emptystate",
+      "components_emptystate_emptystateprops"
+    ],
+    "16": [
+      "services_image_service",
+      "services_image_service_rationale_11",
+      "services_image_service_save_image_from_base64"
+    ],
+    "17": [
+      "components_networkstatus",
+      "components_networkstatus_networkstatus"
+    ],
+    "18": [
+      "frontend_cleanup",
+      "frontend_cleanup_fs"
+    ],
+    "19": [
+      "frontend_sw",
+      "frontend_sw_urlstocache"
+    ],
+    "20": [
+      "icons_agroaiicon",
+      "icons_agroaiicon_agroaiicon"
+    ],
+    "21": [
+      "icons_awardicon",
+      "icons_awardicon_awardicon"
+    ],
+    "22": [
+      "icons_bookopenicon",
+      "icons_bookopenicon_bookopenicon"
+    ],
+    "23": [
+      "icons_cloudyicon",
+      "icons_cloudyicon_cloudyicon"
+    ],
+    "24": [
+      "icons_compassicon",
+      "icons_compassicon_compassicon"
+    ],
+    "25": [
+      "icons_crosshairicon",
+      "icons_crosshairicon_crosshairicon"
+    ],
+    "26": [
+      "icons_fieldcropsicon",
+      "icons_fieldcropsicon_fieldcropsicon"
+    ],
+    "27": [
+      "icons_flaskconicalicon",
+      "icons_flaskconicalicon_flaskconicalicon"
+    ],
+    "28": [
+      "icons_fruitsicon",
+      "icons_fruitsicon_fruitsicon"
+    ],
+    "29": [
+      "icons_gardenflowersicon",
+      "icons_gardenflowersicon_gardenflowersicon"
+    ],
+    "30": [
+      "icons_helpcircleicon",
+      "icons_helpcircleicon_helpcircleicon"
+    ],
+    "31": [
+      "icons_herbsicon",
+      "icons_herbsicon_herbsicon"
+    ],
+    "32": [
+      "icons_historyicon",
+      "icons_historyicon_historyicon"
+    ],
+    "33": [
+      "icons_indoorplantsicon",
+      "icons_indoorplantsicon_indoorplantsicon"
+    ],
+    "34": [
+      "icons_leaficon",
+      "icons_leaficon_leaficon"
+    ],
+    "35": [
+      "icons_listicon",
+      "icons_listicon_listicon"
+    ],
+    "36": [
+      "icons_mapicon",
+      "icons_mapicon_mapicon"
+    ],
+    "37": [
+      "icons_messagesquareicon",
+      "icons_messagesquareicon_messagesquareicon"
+    ],
+    "38": [
+      "icons_moonicon",
+      "icons_moonicon_moonicon"
+    ],
+    "39": [
+      "icons_packageicon",
+      "icons_packageicon_packageicon"
+    ],
+    "40": [
+      "icons_rainyicon",
+      "icons_rainyicon_rainyicon"
+    ],
+    "41": [
+      "icons_snowyicon",
+      "icons_snowyicon_snowyicon"
+    ],
+    "42": [
+      "icons_sprouticon",
+      "icons_sprouticon_sprouticon"
+    ],
+    "43": [
+      "icons_sunicon",
+      "icons_sunicon_sunicon"
+    ],
+    "44": [
+      "icons_thunderstormicon",
+      "icons_thunderstormicon_thunderstormicon"
+    ],
+    "45": [
+      "icons_vegetablesicon",
+      "icons_vegetablesicon_vegetablesicon"
+    ],
+    "46": [
+      "frontend_vite_config"
+    ],
+    "47": [
+      "frontend_vite_env_d"
+    ],
+    "48": [
+      "routers_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07123034227567067,
+    "1": 0.06387921022067364,
+    "2": 0.07560975609756097,
+    "3": 0.07564102564102564,
+    "4": 0.0931174089068826,
+    "5": 0.08067226890756303,
+    "6": 0.08907563025210084,
+    "7": 0.08505747126436781,
+    "8": 0.13157894736842105,
+    "9": 0.13450292397660818,
+    "10": 0.16911764705882354,
+    "11": 0.18181818181818182,
+    "12": 0.4,
+    "13": 0.5,
+    "14": 0.5,
+    "15": 0.6666666666666666,
+    "16": 0.6666666666666666,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0
+  },
+  "gods": [
+    {
+      "id": "frontend_types_consultation",
+      "label": "Consultation",
+      "degree": 15
+    },
+    {
+      "id": "frontend_types_imagefile",
+      "label": "ImageFile",
+      "degree": 12
+    },
+    {
+      "id": "frontend_app_app",
+      "label": "App()",
+      "degree": 10
+    },
+    {
+      "id": "icons_xicon_xicon",
+      "label": "XIcon()",
+      "degree": 9
+    },
+    {
+      "id": "services_geminiservice_getauthheaders",
+      "label": "getAuthHeaders()",
+      "degree": 8
+    },
+    {
+      "id": "components_toastmanager_usetoast",
+      "label": "useToast()",
+      "degree": 7
+    },
+    {
+      "id": "frontend_types_weatherdata",
+      "label": "WeatherData",
+      "degree": 7
+    },
+    {
+      "id": "frontend_types_toastcontexttype",
+      "label": "ToastContextType",
+      "degree": 7
+    },
+    {
+      "id": "routers_auth_login",
+      "label": "login()",
+      "degree": 6
+    },
+    {
+      "id": "icons_teseicon_teseicon",
+      "label": "TeseIcon()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "CalendarProps",
+      "target": "Consultation",
+      "source_files": [
+        "frontend/components/Calendar.tsx",
+        "frontend/types.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities; peripheral node `CalendarProps` unexpectedly reaches hub `Consultation`"
+    },
+    {
+      "source": "get_gemini_model()",
+      "target": "Exception",
+      "source_files": [
+        "backend/services/gemini_service.py",
+        "backend/main.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "App()",
+      "target": "useToast()",
+      "source_files": [
+        "frontend/App.tsx",
+        "frontend/components/ToastManager.tsx"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "App()",
+      "target": "getMe()",
+      "source_files": [
+        "frontend/App.tsx",
+        "frontend/services/authService.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "App()",
+      "target": "continueChat()",
+      "source_files": [
+        "frontend/App.tsx",
+        "frontend/services/geminiService.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

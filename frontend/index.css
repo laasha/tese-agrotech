@@ -1,0 +1,332 @@
+/* ============================================
+   === TESE (თესე) – Global Styles ===
+   ============================================ */
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Fira GO', 'Inter', system-ui, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #d1fae5 0%, #f1f5f9 40%, #f8fafc 100%);
+  background-attachment: fixed;
+  color: #0f172a;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+html.dark body {
+  background: radial-gradient(circle at 50% 0%, #064e3b 0%, #0f172a 40%, #020617 100%);
+  color: #e2e8f0;
+}
+
+/* ============================================
+   === Scrollbar ===
+   ============================================ */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(52, 211, 153, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.5);
+}
+
+::selection {
+  background-color: rgba(16, 185, 129, 0.3);
+  color: #fff;
+}
+
+/* ============================================
+   === LOGO FIX (Critical) ===
+   ============================================ */
+.tese-logo-container {
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px;
+  min-height: 40px;
+  max-width: 40px !important;
+  max-height: 40px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.tese-logo-container svg {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+}
+
+/* ============================================
+   === Footer Logo Fix ===
+   ============================================ */
+footer svg {
+  width: 32px !important;
+  height: 32px !important;
+  max-width: 32px !important;
+  max-height: 32px !important;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   === Modal Fix ===
+   ============================================ */
+.modal-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 9999 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(2, 6, 23, 0.9) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.modal-content {
+  background: #0f172a !important;
+  border: 1px solid rgba(16, 185, 129, 0.2) !important;
+  border-radius: 1.5rem !important;
+  padding: 2rem !important;
+  width: 100% !important;
+  max-width: 448px !important;
+  position: relative !important;
+  max-height: 90vh !important;
+  overflow-y: auto !important;
+  color: white !important;
+}
+
+/* ============================================
+   === Footer Fix ===
+   ============================================ */
+.footer-links {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 2rem !important;
+  justify-content: center !important;
+}
+
+@media (min-width: 640px) {
+  .footer-links {
+    justify-content: space-between !important;
+  }
+}
+
+/* ============================================
+   === Wizard/Onboarding Fix ===
+   ============================================ */
+.wizard-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.wizard-icon {
+  width: 80px !important;
+  height: 80px !important;
+  margin: 0 auto 20px;
+  overflow: hidden;
+}
+
+.wizard-icon svg {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 64px !important;
+  max-height: 64px !important;
+}
+
+@media (min-width: 640px) {
+  .wizard-icon {
+    width: 100px !important;
+    height: 100px !important;
+  }
+  .wizard-icon svg {
+    max-width: 80px !important;
+    max-height: 80px !important;
+  }
+}
+
+/* ============================================
+   === Animations ===
+   ============================================ */
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes viewExit {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.animate-view-enter {
+  animation: viewEnter 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-view-exit {
+  animation: viewExit 0.2s ease-in forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-shake {
+  animation: shake 0.3s ease forwards;
+}
+
+.animate-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  transform: translateX(-100%);
+  background-image: linear-gradient(90deg,
+    rgba(255, 255, 255, 0) 0,
+    rgba(255, 255, 255, 0.05) 20%,
+    rgba(255, 255, 255, 0.1) 60%,
+    rgba(255, 255, 255, 0));
+  animation: shimmer 2s infinite;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+.animate-bounce-once {
+  animation: bounce 0.5s ease-in-out;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ============================================
+   === Map Styles ===
+   ============================================ */
+.map-region,
+.map-city circle {
+  fill: #1e293b;
+  stroke: #0f172a;
+  stroke-width: 1.5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.map-region:hover,
+.map-city:hover circle {
+  fill: #059669;
+  filter: drop-shadow(0 0 8px rgba(5, 150, 105, 0.4));
+  transform: scale(1.01);
+  transform-origin: center;
+}
+
+.map-region.selected,
+.map-city.selected circle {
+  fill: #10b981;
+  stroke: #ecfdf5;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.6));
+}
+
+.map-city-label {
+  font-size: 10px;
+  font-weight: bold;
+  fill: #e2e8f0;
+  text-anchor: middle;
+  pointer-events: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* ============================================
+   === Custom Scrollbar for form ===
+   ============================================ */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(52, 211, 153, 0.15);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.3);
+}
+
+/* ============================================
+   === Leaflet Map Overrides ===
+   ============================================ */
+.leaflet-container {
+  background: #0f172a !important;
+  border-radius: 12px;
+}

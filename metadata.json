@@ -1,0 +1,9 @@
+{
+  "name": "თესე / Tese",
+  "description": "Tese (თესე) - An innovative agro-tech platform providing AI-powered diagnostics, advice, and tools for farmers in Georgia. Plant the future.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}

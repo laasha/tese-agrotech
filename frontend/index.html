@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>თესე / Tese – აგრო-ტექნოლოგიური AI ასისტენტი</title>
+  <meta name="description" content="თესე - აგრო-ტექნოლოგიური AI ასისტენტი. მცენარეების ჭკვიანი მეგობარი. ატვირთე ფოტო და მიიღე აგრო-რჩევები წამებში." />
+  <meta name="theme-color" content="#020617">
+
+  <!-- OpenGraph Social Media Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="თესე / Tese – ჭკვიანი AI აგრონომი" />
+  <meta property="og:description" content="ატვირთეთ მცენარის ფოტო, მიიღეთ დიაგნოზი, ამინდის პროგნოზი და პერსონალური აგრო-რჩევები წამებში." />
+  <meta property="og:url" content="https://www.tese.ge" />
+  <meta property="og:site_name" content="თესე (Tese)" />
+  <meta property="og:image" content="https://www.tese.ge/icon-512x512.png" />
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="თესე / Tese – ჭკვიანი AI აგრონომი" />
+  <meta name="twitter:description" content="ატვირთეთ მცენარის ფოტო, მიიღეთ დიაგნოზი და აგრო-რჩევები წამებში." />
+  <meta name="twitter:image" content="https://www.tese.ge/icon-512x512.png" />
+
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/icon-192x192.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Fira GO', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+GO:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/jspdf@latest/dist/jspdf.umd.min.js"></script>
+  <link rel="stylesheet" href="/index.css">
+
+  <!-- Google Analytics 4 (GA4) Optional Integration -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TESEAGROAI"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TESEAGROAI', { send_page_view: true });
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').then(registration => {
+          console.log('ServiceWorker registration successful with scope: ', registration.scope);
+        }, err => {
+          console.log('ServiceWorker registration failed: ', err);
+        });
+      });
+    }
+  </script>
+</body>
+
+</html>

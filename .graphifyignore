@@ -1,0 +1,16 @@
+*.md
+*.txt
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.pdf
+*.docx
+*.json
+*.html
+*განახლებული*
+requirements.txt
+desktop.ini
+
+
