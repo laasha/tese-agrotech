@@ -32,3 +32,8 @@ dist-ssr
 
 
 .vercel
+
+# Environment variables & secrets
+.env*.local
+.env.pulled*
+.env.vercel*
